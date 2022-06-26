@@ -142,22 +142,6 @@
 }
 ```
 
-
-[nf-code]: tikzlibrarynode-families.code.tex
-[nf-insp]: http://tex.stackexchange.com/q/107227/16595
-[nf-ex-out]: https://i.stack.imgur.com/9fb2y.png
-[nf-more-examples]: https://tex.stackexchange.com/search?q=user%3A16595+node-families
-[po-code1]: tikzlibraryqrr.paths.ortho.code.tex
-[po-code2]: tikzlibraryqrr.paths.ortho.tex
-[po-insp1]: https://tex.stackexchange.com/q/45347/16595
-[po-insp2]: https://tex.stackexchange.com/q/102385/16595
-[po-insp3]: https://texwelt.de/fragen/1289
-[po-ex]: https://tex.stackexchange.com/search?q=user%3A16595+paths.ortho
-[timer-code]: tikzlibraryqrr.paths.timer.code.tex
-[timer-insp1]: https://tex.stackexchange.com/q/106558/16595
-[timer-insp2]: https://tex.stackexchange.com/a/543268/16595
-[pi-code]: tikzlibrarypatterns.images.code.tex
-[pi-insp]: https://tex.stackexchange.com/q/103980/16595
 [sh-openrectangle-insp]: https://tex.stackexchange.com/q/140842/16595
 [sh-openrectangle-ex-out]: https://i.stack.imgur.com/V8oS6.png
 [sh-roundedrectangle-insp]: https://tex.stackexchange.com/q/122273/16595
@@ -165,5 +149,3 @@
 [sh-roundedrectangle-ex-out-2]: https://i.stack.imgur.com/lSydR.png
 [sh-roundedrectangle2-insp]: https://texwelt.de/fragen/1180
 [sh-roundedrectangle2-ex-out]: http://texwelt.de/wissen/upfiles/de1180-0_1.png
-
-[^lineto]: TikZ uses the same timer `\tikz@timer@line` that's used for `--` also for `rectangle`. Without patching `\tikz@rect@B` this can't be changed.
