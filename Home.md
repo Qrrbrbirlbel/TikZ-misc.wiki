@@ -1,4 +1,3 @@
-# Libraries for PGF or TikZ
 ## TikZ library `node-families`
 
 **Load with:**
@@ -165,8 +164,6 @@ If one wants to specify the point that is `1cm` from `(1,2)` to `(3,0)` one need
 or the `norm` `to path`:
 
     \draw (1,2) to[norm] (3,0);
-
-## [Shapes](https://github.com/Qrrbrbirlbel/pgf/wiki/Shapes)
 
 [nf-code]: tikzlibrarynode-families.code.tex
 [nf-insp]: http://tex.stackexchange.com/q/107227/16595
