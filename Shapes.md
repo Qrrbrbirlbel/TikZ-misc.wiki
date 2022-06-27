@@ -40,7 +40,7 @@
  1. [`pgflibraryqrr.shapes.roundedrectangle.code.tex`](pgflibraryqrr.shapes.roundedrectangle.code.tex)
  2. [`tikzlibraryqrr.shapes.roundedrectangle.code.tex`](tikzlibraryqrr.shapes.roundedrectangle.code.tex)
 
-**Inspiration:** [Wie kann ich mit TikZ Node-Formen zeichnen, die entgegengesetzt abgerundet sind?][sh-roundedrectangle-insp]
+**Inspiration:** [Specific tikz shape with parameters](https://tex.stackexchange.com/questions/122273/specific-tikz-shape-with-parameters)][sh-roundedrectangle-insp]
 
 **Example:** ([1st output][sh-roundedrectangle-ex-out-2], [2nd output][sh-roundedrectangle-ex-out])
 ```latex
