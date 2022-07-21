@@ -139,3 +139,16 @@ The last one is especially useful, for example if you want to [calculate colors]
 color/.pgfmath strcat=
    {"OrangeRed!",(1.2-#1)*100,"!white"}
 ```
+
+# PGFkeys: key `/utils/if`
+Sometimes one wants to use keys (including `insert path`) when a condition does or does not apply. For this we can use
+```latex
+/utils/if={<cond>}{<keys true>}{<keys false>}
+```
+
+An untested key `/utils/IF` exists that allows the syntaxes
+```latex
+/utils/IF=(<cond>) <keys true> else <keys false>
+/utils/IF=(<cond>) <keys true>
+```
+If either `<keys true>` or `<keys false>` contain `,` or `=`, they need to be put in braces anyway, though.
